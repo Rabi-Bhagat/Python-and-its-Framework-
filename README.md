@@ -3,7 +3,7 @@
 ## Submitted By
 - **Name:** Rabi Prasad Bhagat
 - **Roll No:** 11232737 
-- **Section:** 5C3  
+- **Section:** 5C2 
 
 ## Submitted To
 - **Dr. Aayush Shrivastava**
